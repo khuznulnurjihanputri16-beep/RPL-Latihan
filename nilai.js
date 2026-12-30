@@ -15,8 +15,8 @@ function huruf(n) {
  * @returns {number} Nilai akhir dibulatkan 1 desimal
  */
 function nilaiAkhir(tugas, uts, uas) {
-  const total = tugas * 0.3 + uts * 0.3 + uas * 0.4;
-  return Math.round(total * 10) / 10;
+    const total = tugas * 0.3 + uts * 0.3 + uas * 0.4;
+    return Math.round(total * 10) / 10;
 }
 
 /**
@@ -25,11 +25,14 @@ function nilaiAkhir(tugas, uts, uas) {
  * @returns {string} Huruf mutu (A, B, C)
  */
 function hurufMutu(nilai) {
-  if (nilai >= 85) {
-    return "A";
-  }
-  if (nilai >= 70) {
-    return "B";
-  }
-  return "C";
+    if (nilai >= 85) {
+        return "A";
+    }
+    if (nilai >= 70) {
+        return "B";
+    }
+    if (nilai >= 55) {
+        return "C";
+    }
+    return "D";
 }
